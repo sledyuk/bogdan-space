@@ -319,7 +319,7 @@ section[id]{ scroll-margin-top:16px; }
 @media (max-width:620px){ .aw-head{ grid-template-columns:1fr; } .aw-icon{ order:-1; width:96px; } }
 
 /* ---------- experience ---------- */
-.xp-sec{ padding-block:0 clamp(3rem,7vw,5.5rem); }
+.xp-sec{ padding-block:clamp(3rem,7vw,5.5rem); }
 .sheet{ background:var(--card); border:1px solid var(--line); border-radius:var(--r-card); }
 .xp-head{ display:flex; flex-wrap:wrap; align-items:end; justify-content:space-between; gap:1rem 2rem; }
 .filter{ display:flex; flex-wrap:wrap; gap:2px; padding:4px; border-radius:16px; background:var(--tile); }
