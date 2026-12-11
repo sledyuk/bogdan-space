@@ -1,7 +1,7 @@
 ---
 interface Props {
   stack: string[];
-  note: string;
+  note?: string;
 }
 const { stack, note } = Astro.props;
 ---
@@ -11,5 +11,5 @@ const { stack, note } = Astro.props;
   <ul class="chips">
     {stack.map((s) => <li class="chip">{s}</li>)}
   </ul>
-  <p class="built-note">{note}</p>
+  {note && <p class="built-note">{note}</p>}
 </div>

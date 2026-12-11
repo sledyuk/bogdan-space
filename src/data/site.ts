@@ -224,7 +224,6 @@ export const aiWhisper = {
   ],
   logoNote: 'I also drew the logo: a voice wave writes a W and points at a compass beside a face.',
   stack: ['Tauri 2', 'Rust', 'Next.js', 'NestJS', 'PostgreSQL', 'Python', 'FastAPI'],
-  stackNote: 'The product belongs to the client, so it is described here and not shown.',
 };
 
 /* ---------- all projects ---------- */
