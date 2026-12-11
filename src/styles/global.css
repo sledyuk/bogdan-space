@@ -134,7 +134,7 @@ section[id]{ scroll-margin-top:16px; }
 
 /* ---------- from idea to release ---------- */
 .sec-title{ font-size:clamp(1.8rem,3.6vw,2.7rem); font-weight:700; letter-spacing:-.04em; line-height:1.08; }
-.ship{ padding-block:clamp(.5rem,2vw,1.5rem) clamp(3rem,7vw,5.5rem); }
+.ship{ padding-block:clamp(3rem,7vw,5.5rem); }
 .ship-head{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1rem clamp(1.5rem,5vw,4.5rem); align-items:end; }
 .ship-head .lead{ max-width:32rem; text-wrap:pretty; }
 .ship-steps{ counter-reset:step; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--gap); margin-top:clamp(1.5rem,3.5vw,2.4rem); }
@@ -409,7 +409,7 @@ section[id]{ scroll-margin-top:16px; }
 .dock-menu summary::-webkit-details-marker{ display:none; }
 .dock-menu summary::after{ content:""; width:.36rem; height:.36rem; border-left:1.5px solid currentColor; border-top:1.5px solid currentColor; transform:translateY(2px) rotate(45deg); }
 .dock-menu ul{
-  position:absolute; bottom:calc(100% + 14px); right:-5px; min-width:15.5rem; max-width:calc(100vw - 24px); max-height:min(70vh, 34rem); overflow-y:auto; display:grid; gap:2px; padding:6px;
+  position:absolute; bottom:calc(100% + 14px); left:-5px; min-width:15.5rem; max-width:calc(100vw - 24px); max-height:min(70vh, 34rem); overflow-y:auto; display:grid; gap:2px; padding:6px;
   background:var(--card); border:1px solid var(--line); border-radius:20px; box-shadow:0 22px 44px -18px var(--shadow);
 }
 .dock-menu li a{ display:grid; grid-template-columns:34px minmax(0,1fr); gap:.75rem; align-items:center; padding:.5rem .6rem; border-radius:14px; text-decoration:none; color:var(--ink); font-weight:600; line-height:1.3; }
