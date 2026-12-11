@@ -1,0 +1,22 @@
+---
+// One divider in the projects folder: a tab on top, the product sheet below.
+// The sheets pin as you scroll and the next one slides over (see scripts/folder.ts).
+interface Props {
+  i: number;
+  count: number;
+  tone: 'ds' | 'kk' | 'aw';
+  name: string;
+  icon: string;
+}
+const { i, count, tone, name, icon } = Astro.props;
+const edge = i === 0 ? 'start' : i === count - 1 ? 'end' : 'mid';
+---
+
+<div class={`fold fold-${tone}`} style={`--i:${i};--n:${count}`} data-fold data-edge={edge}>
+  <div class="fold-tab" aria-hidden="true">
+    <img src={icon} alt="" width="160" height="160" decoding="async" />
+    <span>{name}</span>
+  </div>
+  <slot />
+  <span class="fold-shade" aria-hidden="true"></span>
+</div>
