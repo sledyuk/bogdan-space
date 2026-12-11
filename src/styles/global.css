@@ -250,7 +250,6 @@ section[id]{ scroll-margin-top:16px; }
 
 .built{ display:grid; grid-template-columns:auto minmax(0,1fr); gap:.6rem 1.2rem; align-items:center; margin-top:clamp(.4rem,1vw,.8rem); }
 .built > span{ font-size:.875rem; font-weight:600; }
-.built-note{ grid-column:1 / -1; font-size:.875rem; color:var(--r-muted); max-width:46rem; }
 @media (max-width:560px){ .built{ grid-template-columns:1fr; } }
 
 /* Kachkachi */

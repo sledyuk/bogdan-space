@@ -161,7 +161,6 @@ export const daysync = {
     },
   ] as Card[],
   stack: ['React Native', 'MobX', 'NestJS', 'Prisma', 'PostgreSQL', 'Next.js', 'Cloudflare Workers'],
-  stackNote: 'Subscriptions from Apple, Google and Paddle land in one ledger, and every write carries an idempotency key.',
 };
 
 export const kachkachi = {
@@ -202,7 +201,6 @@ export const kachkachi = {
     },
   ] as Card[],
   stack: ['Next.js', 'Cloudflare Workers', 'Expo', 'React Native', 'PostgreSQL', 'Drizzle'],
-  stackNote: 'One primary action per screen, no tutorials, no social feed.',
 };
 
 export const aiWhisper = {
@@ -349,7 +347,7 @@ export const allProjects = {
       text: 'Vehicle-transit tracking for car dealers and 6,000 transporters.',
       platforms: ['Mobile'],
       url: 'https://runbuggy.com',
-      mono: { letters: 'RB', color: '#1C8CD8' },
+      icon: '/assets/projects/runbuggy.webp',
     },
     {
       name: 'Trastra',
@@ -358,7 +356,7 @@ export const allProjects = {
       status: 'closed',
       text: 'A crypto-banking platform for more than 400,000 users.',
       platforms: ['Web', 'Mobile'],
-      mono: { letters: 'T', color: '#2E3A48' },
+      icon: '/assets/projects/trastra.webp',
     },
     {
       name: 'Famepick',
@@ -367,7 +365,7 @@ export const allProjects = {
       status: 'closed',
       text: 'A platform that connected creators and brands.',
       platforms: ['Web', 'Mobile'],
-      mono: { letters: 'F', color: '#0F2A4A' },
+      icon: '/assets/projects/famepick.webp',
     },
   ] as ProjectEntry[],
 };
